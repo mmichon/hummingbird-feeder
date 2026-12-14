@@ -2,12 +2,11 @@
 
 A hanging hummingbird feeder built around a Raspberry Pi camera. The camera looks out of the feeder's nose, down at three red flower ports. A bird feeding there faces the lens from about 6.5 cm away. It records motion-triggered clips, and an AI model names the species.
 
-<!-- TODO: photo of the finished feeder (photos/feeder.jpg) goes here -->
-![Assembled feeder (render)](render/periscope.png)
+<img src="photos/feeder.jpg" alt="The finished feeder hanging from a cable, camera pod under its visor, three red flower ports on the lid" width="420">
 
-| Side view | Flower port | Vents (section) |
-|---|---|---|
-| ![](render/periscope_side.png) | ![](render/periscope_flower.png) | ![](render/periscope_vents.png) |
+| Render | Side view | Flower port | Vents (section) |
+|---|---|---|---|
+| ![](render/periscope.png) | ![](render/periscope_side.png) | ![](render/periscope_flower.png) | ![](render/periscope_vents.png) |
 
 ## What it is
 - **Feeder:** a ~140 mL nectar trough, shaped like a slim keel, hangs under a tube that holds the camera. The trough is clear PETG, so you can see the nectar level. It slides out forward for cleaning, and lugs on its underside hold it in place. A lid with a finger notch closes the top.
