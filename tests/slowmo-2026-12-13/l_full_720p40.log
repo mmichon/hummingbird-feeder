@@ -1,0 +1,15 @@
+[7:37:07.467271617] [10790]  INFO Camera camera_manager.cpp:340 libcamera v0.8.0+rpt20261104
+[7:37:07.522835301] [10793]  WARN CameraSensorProperties camera_sensor_properties.cpp:626 No static properties available for 'imx708_wide'
+[7:37:07.522959623] [10793]  WARN CameraSensorProperties camera_sensor_properties.cpp:628 Please consider updating the camera sensor properties database
+[7:37:07.523165247] [10793]  INFO RPI pipeline_base.cpp:1144 Using configuration file '/usr/share/libcamera/pipeline/rpi/vc4/rpi_apps.yaml'
+[7:37:07.601988026] [10793]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/vc4/imx708_wide.json
+[7:37:07.616360481] [10793]  WARN CameraSensor camera_sensor_legacy.cpp:518 'imx708_wide': No sensor delays found in static properties. Assuming unverified defaults.
+[7:37:07.617596727] [10793]  INFO Camera camera_manager.cpp:223 Adding camera '/base/soc/i2c0mux/i2c@1/imx708@1a' for pipeline handler rpi/vc4
+[7:37:07.617654279] [10793]  INFO RPI vc4.cpp:445 Registered camera /base/soc/i2c0mux/i2c@1/imx708@1a to Unicam device /dev/media1 and ISP device /dev/media0
+Mode selection for 2304:1296:10:P(40)
+    SRGGB10_CSI2P,1536x864/120.135 - Score: 2400
+    SRGGB10_CSI2P,2304x1296/56.0255 - Score: 0
+    SRGGB10_CSI2P,4608x2592/14.3536 - Score: 52192.8
+[7:37:07.629959762] [10790]  INFO Camera camera.cpp:1216 configuring streams: (0) 1280x720-YUV420/Rec709 (1) 2304x1296-SBGGR10_CSI2P/RAW
+[7:37:07.630467573] [10793]  INFO RPI vc4.cpp:620 Sensor: /base/soc/i2c0mux/i2c@1/imx708@1a - Selected sensor format: 2304x1296-SBGGR10_1X10/RAW - Selected unicam format: 2304x1296-pBAA/RAW
+Halting: reached timeout of 8000 milliseconds.
