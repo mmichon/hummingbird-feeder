@@ -45,6 +45,8 @@ The Pi runs `birdcam`, the same service as the companion seed feeder:
 - Gemini checks each visit and names the species. In this feeder the prompts describe the flower ports and hummingbird field marks: iridescent gorgets, and Anna's vs Allen's/Rufous. Visiting seed-eaters such as juncos still get named correctly.
 - It reports to Home Assistant over MQTT.
 - Focus is fixed at 15 dioptres (≈ 67 mm).
+- Visits show up in a web gallery. Its **Live** button (or HA's Live view switch) streams the camera for 5 minutes at a time.
+- Power is a USB cable to the Pi. A solar panel and a cheap power bank didn't work: the bank cut its output whenever the panel's charge came or went, and the Pi kept rebooting. The planned solar setup is a power-manager board with 18650 cells (see `AGENTS.md`).
 
 For true slow motion, the benchmark shows the Zero 2 W tops out at 60 fps (cropped) or 40 fps (full field), so 4× and beyond needs a Pi 5. Wings beat at 50–80 Hz, so no frame rate here freezes them, and the blur looks natural.
 
